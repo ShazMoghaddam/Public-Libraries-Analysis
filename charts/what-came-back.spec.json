@@ -1,0 +1,32 @@
+{
+  "options": {
+    "decimals": 0,
+    "goal": 100,
+    "goalLabel": "2019",
+    "heading": "Each activity per resident in 2024, as a share of 2019",
+    "horizontal": true,
+    "labels": [
+      "Event attendance",
+      "Loans",
+      "Visits",
+      "Questions for staff",
+      "Public computer use"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        109,
+        90,
+        71,
+        64,
+        34
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

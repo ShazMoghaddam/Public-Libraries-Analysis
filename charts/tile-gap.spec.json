@@ -1,0 +1,27 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Visits per resident, 2024",
+    "height": 150,
+    "labels": [
+      "Richest",
+      "Poorest"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "light",
+    "values": [
+      [
+        6.7,
+        2.3
+      ]
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

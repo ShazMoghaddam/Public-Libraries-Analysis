@@ -1,0 +1,16 @@
+{
+  "options": {
+    "heading": "Back since Covid",
+    "labels": [
+      "of 2019's visits"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      71
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}
