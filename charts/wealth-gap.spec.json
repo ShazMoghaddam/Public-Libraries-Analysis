@@ -1,0 +1,41 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Visits per resident, towns grouped by wealth. Same 160 towns both years",
+    "height": 240,
+    "labels": [
+      "Richest quarter",
+      "Second",
+      "Third",
+      "Poorest quarter"
+    ],
+    "series": [
+      "2019",
+      "2024"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "light",
+    "values": [
+      [
+        7.9,
+        6.3,
+        5,
+        3.6
+      ],
+      [
+        6.7,
+        4.2,
+        3.5,
+        2.3
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,28 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "How much of the difference between towns each method explains, 2019",
+    "horizontal": true,
+    "labels": [
+      "The state's typical town",
+      "Town wealth",
+      "Wealth, spending and size",
+      "The town's own figure last year"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        0,
+        28,
+        59,
+        90
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
